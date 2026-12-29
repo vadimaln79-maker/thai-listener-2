@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101827"><link rel="manifest" href="/manifest.json">
+<title>Thai Listener</title>
+<style>
+:root{color-scheme:dark;--bg:#101827;--panel:#1b2738;--muted:#a9b5c7;--accent:#7dd3fc}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#f7fafc;font:16px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{max-width:720px;margin:auto;padding:22px 16px 48px}.top{display:flex;justify-content:space-between;align-items:center;margin:10px 0 24px}
+h1{font-size:25px;margin:0}.sub{color:var(--muted);font-size:13px;margin-top:5px}
+.status{font-size:12px;color:#cbd5e1;background:#263449;border-radius:99px;padding:8px 11px}
+button{border:0;border-radius:15px;padding:15px 18px;font-size:16px;font-weight:700;cursor:pointer}
+#toggle{width:100%;background:#0284c7;color:white;margin:12px 0}
+#toggle.stop{background:#dc2626}.hint{font-size:13px;color:var(--muted);line-height:1.5}
+.panel,.item{background:var(--panel);border:1px solid #2c3a4f;border-radius:18px;padding:16px;margin:12px 0}
+.row{display:flex;justify-content:space-between;gap:12px;align-items:center}
+.tag{font-size:12px;border-radius:99px;padding:6px 9px;background:#334155;color:#e2e8f0}
+.label{font-size:11px;letter-spacing:.08em;color:var(--muted);font-weight:700;margin-bottom:8px}
+.thai{font-size:20px;line-height:1.5}.ru{font-size:18px;line-height:1.5;margin-top:12px}
+#feed{margin-top:18px}.empty{text-align:center;color:var(--muted);padding:26px 12px}
+footer{color:var(--muted);font-size:12px;line-height:1.5;margin-top:22px}
+</style></head>
+<body><main>
+<div class="top"><div><h1>Thai Listener</h1><div class="sub">Тайская речь → русский перевод</div></div><div id="status" class="status">Не слушаю</div></div>
+<div class="panel">
+<div class="row"><strong>Прослушивание рядом</strong><span class="tag">Тайский · Русский</span></div>
+<p class="hint">Нажми «Начать». Разреши доступ к микрофону. Не используй запись чужих разговоров без согласия участников.</p>
+<button id="toggle">🎙 Начать прослушивание</button>
+<div class="hint" id="support">Проверяю поддержку аудио…</div>
+</div>
+<div class="row"><strong>Распознанные фразы</strong><button id="clear" style="background:#263449;color:white;padding:9px 12px;font-size:13px">Очистить</button></div>
+<div id="feed"><div class="empty">Здесь появятся тайский оригинал и русский перевод.</div></div>
+<footer>Первая версия — демонстрационный веб-прототип. Для надёжного непрерывного распознавания тайской речи на iPhone нужен сервер распознавания речи и переводчик. Определение пола по голосу ненадёжно; в этой версии оно не имитируется и не угадывается.</footer>
+</main>
+<script src="/app.js"></script></body></html>
